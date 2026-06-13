@@ -1,0 +1,527 @@
+*{
+    background-color: black;
+    padding:0px;
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+header{
+    position: fixed;
+}
+
+.headertop{
+    background-color: rgb(23, 23, 23);
+    display: flex;
+    flex-wrap: wrap;
+    /* max-width:1550px; */
+    
+    height: 55px;
+    align-content: center;
+}
+.headertopleft{
+    display:flex;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    gap:15px;
+    background-color: rgb(23, 23, 23);
+    
+   
+    align-content: center;
+}
+.headertopleft i {
+    margin-left: 5px;
+    background-color: rgb(23, 23, 23);
+    
+    /* margin-top: 8px; */
+    font-size: 25px;
+    color: white;
+    
+}
+.spotifyicon{
+     background-color: rgb(23, 23, 23);
+    font-size: 34px;
+}
+.houseicon i{
+    margin-top: 4px;
+    
+    
+    padding:5px;
+    border: 1px solid rgb(37, 33, 33);
+    border-radius: 50%;
+     background-color: rgb(23, 23, 23);
+ 
+
+}
+.search{
+ border: 2px solid rgb(37, 33, 33);
+ border-radius: 20px;
+ align-items: center;
+ /* flex-grow: 1;  */
+ display: flex;
+ width:450px;
+  gap: 10px;
+  background-color: rgb(37, 33, 33);
+  line-height: 40px;
+  margin-left:-9px;
+  justify-content:space-between;
+}
+
+
+.searchicon i{
+    margin-left: 5px;
+    font-size: 20px;
+     color:rgba(228, 221, 221, 0.8);
+    font-weight: 600;
+     background-color: rgb(23, 23, 23);
+}
+.browser{
+      margin-left: 5px;
+    font-size: 20px;
+    
+   
+    font-weight: 600;
+   padding :3px 10px 0px 0px;
+    background-color: rgb(23, 23, 23);
+   
+}
+.browser i{
+     color:rgba(228, 221, 221, 0.8);
+      background-color: rgb(23, 23, 23);
+}
+
+
+
+#inputtext{
+    border: none;
+    background-color:rgb(37, 33, 33);
+   
+ 
+    margin: 1px;
+    line-height: 30px;
+    margin-right: 170px;
+       border-right:1px solid rgb(116, 111, 111); ;
+    
+}
+
+.headertopmid{
+    display: flex;
+    align-content: center;
+    padding:3px ;
+     gap:10px;   
+    padding-top: 5px;
+    margin:6px 0px 6px 110px;
+    border-right:1px solid white;
+    margin-left: 250px;
+     background-color: rgb(23, 23, 23);
+
+     
+}
+.headertopmid h3{
+     background-color: rgb(23, 23, 23);
+    color:rgba(228, 221, 221, 0.8);
+}
+#download{
+    margin-right: 40px;
+}
+.headertopright{
+    display: flex;
+    align-items: center; 
+    gap :30px; 
+   margin-left: 50px;
+    background-color: rgb(23, 23, 23);
+
+}
+.installapp{
+    display: flex;
+     color:rgba(228, 221, 221, 0.8);
+      background-color: rgb(23, 23, 23);
+}
+.buttons{
+     background-color: rgb(23, 23, 23);
+}
+.signup{
+    border: none;
+    background-color: black;
+   color:rgba(228, 221, 221, 0.8);
+    font-weight: bold;
+    font-size: 15px;
+     background-color: rgb(23, 23, 23);
+}
+.login{
+    font-weight: bold;
+    background-color: white;
+    border: 10px solid white;
+    /* height: 50px; */
+    /* width: 100px; */
+    padding : 5px 25px;
+    margin-left: 15px;
+    font-size: 15px;
+    border-radius:30px;
+}
+/* ============================================mainleft============================================ */
+.main1{
+    display:flex;
+    flex-wrap: wrap;
+    gap:50px;
+    
+    
+    max-width: 1540px;
+    
+    background-color: black;  
+}
+.mainleft{
+     display: flex;
+    flex-direction:column ;
+    width:400px;
+    height:650px;
+    gap:20px;
+    padding:1px;
+    position: fixed;
+    /* background-color: rgb(37, 37, 37); */
+    background-color: rgb(22, 21, 21);
+    margin-top: 54px;
+}
+.libraryplus{
+    display: flex;
+    justify-content: space-between;
+    color:white;
+    padding:15px;
+    font-size: 15px;
+    box-shadow:0px 3px 5px black ;
+    background-color: rgb(24, 24, 24);
+}
+.libraryplus h3{
+    background-color: rgb(24, 24, 24);
+    
+}
+.libraryplus i{
+    font-weight: 550;
+     background-color: rgb(22, 21, 21);
+
+}
+.playlistpodcast{
+display: flex;
+flex-direction: column;    
+gap:30px;
+   background-color: rgb(22, 21, 21);
+
+
+}
+.playlistpodcast h3 {
+
+    font-size: 15px;
+    color:white;
+     background-color: rgb(44, 43, 43);
+}
+.playlistpodcast p{
+    color: white;
+     background-color: rgb(44, 43, 43);
+}
+.playlist{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+    background-color: rgb(44, 43, 43);
+    border-radius: 10px;
+    padding:15px;
+
+}
+.podcasts{
+
+ display: flex;
+    flex-direction: column;
+    gap:15px;
+    background-color: rgb(44, 43, 43);
+    border-radius: 10px;
+    padding:15px;
+    
+
+}
+
+.button{
+    background-color: white;
+    color: black;
+    padding:8px 8px;
+    border-radius: 30px;
+    width:150px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+.footerthing{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    margin-top: 50px;
+     background-color: rgb(44, 43, 43);
+}
+.footertop{
+    display: flex;
+    flex-wrap: wrap;
+    gap:15px;
+     background-color: rgb(44, 43, 43);
+     padding:20px 0px 0px 0px;
+
+}
+.footertop p{
+    color:rgb(150, 147, 147);
+    font-size: 12px;
+    /* padding:6px; */
+    margin:0px 10px;
+    font-weight: 300;
+     background-color: rgb(44, 43, 43);
+}
+.footerbottom{
+    margin:0px 10px;
+    color:white;
+    font-size:14px;
+     background-color: rgb(44, 43, 43);
+     padding:20px 0px 20px 0px;
+     
+
+
+}
+.footerbottom h5{
+    background-color: rgb(44, 43, 43);
+    
+
+}
+.language{
+    margin:10px 5px 20px 5px;
+     /* background-color: rgb(44, 43, 43); */
+     background-color: rgb(22, 21, 21);
+     padding:0px 1px;
+    
+
+}
+.language button{
+    padding:12px 12px;
+    border-radius: 30px;
+     background-color: rgb(44, 43, 43);
+     color:white;
+     border:1px solid white;
+}
+.language button i{
+     background-color: rgb(44, 43, 43);
+    
+}
+/* mainright================================================================================================================ */
+.mainright{
+    margin-left: 410px;
+    padding:4px;
+    gap:2px;
+    background-color: rgba(53, 53, 54, 0.729);
+    white-space: nowrap;
+    overflow-x: auto;
+}
+.trendingsong{
+    
+       background-color: rgba(53, 53, 54, 0.729);
+       padding: 15px;
+       display: flex;
+       flex-direction: column;
+       gap: 4px;
+       margin-top: 40px;
+}
+.trendingsongtop{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+  background-color: rgba(35, 35, 35, 0.729);
+}
+.trendingsongtop h3 {
+    padding-top: 2px;
+    color:white;
+    font-size:25px;
+    font-weight: 545;
+    margin-left: 15px;
+     background-color: rgba(35, 35, 35, 0.729);
+}
+.trendingsongtop p{
+     color:rgb(156, 152, 152);
+     margin-top: 6px;
+     margin-right: 15px;
+     
+       
+
+      background-color: rgba(35, 35, 35, 0.729);
+}
+.song{
+    display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+     
+     gap:5px;
+}
+.songbio {
+     display: flex;
+     flex-direction: column;
+     
+   
+    background-color: rgba(53, 53, 54, 0.729);
+     padding-left: 30px;
+}
+.songbio p{
+  color: aliceblue;
+    /* background-color: rgba(53, 53, 54, 0.729); */
+}
+.songname p{
+    color: rgb(64, 63, 63);
+    font-size: 18px;
+    /* margin-bottom: 3px; */
+    /* background-color: rgba(53, 53, 54, 0.729); */
+    
+}
+.songname h5{
+    background-color: rgba(53, 53, 54, 0.729);
+    color: white;
+    padding:5px;
+    /* margin-bottom: 20px; */
+    font-weight: 500;
+}
+.songbio img{
+     background-color: rgba(53, 53, 54, 0.729);
+    height: 150px;
+    padding:15px ;
+
+}
+.popular{
+      display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      padding:0px 20px;
+     
+     gap:20px;
+
+}
+.popularbio{
+     display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      flex-direction: column;
+     
+     gap:7px;
+     padding:10px;
+     margin-left: 20px;
+
+}
+.popularbio img{
+    height: 150px;
+    /* width: 100%; */
+    border-radius: 50%;
+
+}
+.popularname h5{
+     background-color: rgba(53, 53, 54, 0.729);
+    color: white;
+    padding:5px;
+    /* margin-bottom: 20px; */
+    font-weight: 500;
+
+}
+.popularname p{
+     
+      color: rgb(64, 63, 63);
+    font-size: 18px;
+
+}
+.popularalbum{
+     display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      padding:0px 20px;
+     
+     gap:20px;
+
+
+}
+.popularalbumbio{
+    display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      flex-direction: column;
+     
+     gap:7px;
+     padding:10px;
+     margin-left: 20px;
+
+}
+.popularalbumbio img{
+    height: 150px;
+    width:100%;
+}
+.popularalbumname h5{
+       background-color: rgba(53, 53, 54, 0.729);
+    color: white;
+    padding:5px;
+    /* margin-bottom: 20px; */
+    font-weight: 500;
+
+}
+.popularalbumname p{
+color: rgb(64, 63, 63);
+    font-size: 18px;
+}
+.popularradio{
+     display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      padding:0px 20px;
+     
+     gap:20px;
+
+
+}
+.popularradiobio{
+    display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      flex-direction: column;
+     
+     gap:7px;
+     padding:10px;
+     margin-left: 20px;
+
+}
+.popularradiobio img{
+    height: 150px;
+    width:100%;
+}
+.popularradioname h5{
+       background-color: rgba(53, 53, 54, 0.729);
+    color: white;
+    padding:5px;
+    /* margin-bottom: 20px; */
+    font-weight: 500;
+
+}
+.popularradioname p{
+color: rgb(64, 63, 63);
+    font-size: 18px;
+}
+.charts{
+     display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      padding:0px 20px;
+     
+     gap:20px;
+
+
+}
+.chartsbio{
+    display: flex;
+      background-color: rgba(53, 53, 54, 0.729);
+      flex-direction: column;
+     
+     gap:7px;
+     padding:10px;
+     margin-left: 20px;
+
+}
+.chartsbio img{
+    height: 150px;
+    width:100%;
+}
+.chartsname h5{
+       background-color: rgba(53, 53, 54, 0.729);
+    color: white;
+    padding:5px;
+    /* margin-bottom: 20px; */
+    font-weight: 500;
+
+}
+.chartsname p{
+color: rgb(64, 63, 63);
+    font-size: 18px;
+}
